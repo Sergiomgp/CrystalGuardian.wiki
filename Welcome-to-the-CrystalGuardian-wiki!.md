@@ -1,13 +1,11 @@
-Welcome to the CrystalGuardian wiki!
-
 Crystal Guardian was developed as the last project I've made in my Multimedia Degree and is a first person 3D game, developed using Unity3D
 
 This was a one man project and all the programming and level design were developed by me, as well as the main character's hands and animations.
 
 All other assets come from 3 different asset packs, them being:
 
-Polygon Dungeon by Synty Studios
-Low Poly Character - Mummy & Dragon by InfinityPBR
+Polygon Dungeon by Synty Studios <br>
+Low Poly Character - Mummy & Dragon by InfinityPBR<br>
 Magic Arsenal by ARCHANOR VFX
 
 The development cycle of CrystalGuardian was ≈ 4 months and the game currently has a full playable level as well as working menus
